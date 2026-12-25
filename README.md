@@ -1,15 +1,12 @@
 
 <div align="center">
 
-# DANIEL TANASESCU
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:2563EB&height=250&section=header&text=DANIEL%20TANASESCU&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20Artificial%20Intelligence%20%7C%20Automation&descSize=17&descAlignY=55" />
 
-### Software Engineering • Artificial Intelligence • Intelligent Automation
-
-Building intelligent software, autonomous systems, and modern digital platforms.
+## Building Intelligent Systems and Modern Digital Platforms
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danieltanasescu.dev)
 ![Focus](https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-2563EB?style=for-the-badge)
-![Location](https://img.shields.io/badge/BASED_IN-DENMARK-C8102E?style=for-the-badge)
 
 ---
 
@@ -111,4 +108,6 @@ It is something to understand, challenge, design, and advance.
 **[danieltanasescu.dev](https://danieltanasescu.dev)**
 
 </div>
+
+
 
