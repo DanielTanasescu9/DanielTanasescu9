@@ -38,7 +38,7 @@ I am particularly interested in the intersection of software engineering and art
 |:---|:---|
 | **[Universal AI Skills](https://github.com/DanielTanasescu9/Universal-AI-Skills)** | An open-source ecosystem of 64 specialized AI skills covering engineering, research, strategy, design, and quality assurance. |
 | **THE MACHINE** | An experimental intelligence architecture exploring autonomous reasoning, continual learning, adaptation, and discovery. |
-| **AI-CEO** | A multi-agent orchestration system designed for autonomous software development and coordinated task execution. |
+| **[AI-CEO](https://github.com/DanielTanasescu9/AI-CEO)** | A multi-agent orchestration system designed for autonomous software development and coordinated task execution. |
 | **[RAW AI FACTORY](https://github.com/DanielTanasescu9/Raw-AI-Factory)** | An experimental AI engineering and model development infrastructure. |
 | **Data Mastery Academy** | A digital education platform for programming, data analytics, and technology education. |
 | **LEDGER-AI** | An intelligent personal finance application combining deterministic financial processing with AI-assisted analysis. |
