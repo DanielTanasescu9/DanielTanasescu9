@@ -3,11 +3,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:142D52,100:030712&height=250&section=header&text=DANIEL%20TANASESCU&fontSize=50&fontColor=E5E4E2&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20Artificial%20Intelligence%20%7C%20Automation&descSize=17&descAlignY=55" />
 
-
 ## Building Intelligent Systems and Modern Digital Platforms
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-142D52?style=for-the-badge&logo=googlechrome&logoColor=E5E4E2)](https://danieltanasescu.dev)
-![Focus](https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-365D8D?style=for-the-badge&labelColor=030712&color=142D52)
+![Focus](https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-142D52?style=for-the-badge&labelColor=030712)
 
 </div>
 
@@ -15,11 +14,9 @@
 
 <img width="100%" alt="01 / About" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:142D52,100:030712&height=60&text=01%20%2F%20ABOUT&fontSize=23&fontColor=E5E4E2" />
 
-I am an independent software developer focused on engineering intelligent systems, modern applications, and technology-driven solutions.
+Independent software developer focused on artificial intelligence, software architecture, data engineering, and intelligent automation.
 
-My work spans artificial intelligence, autonomous agents, software architecture, data engineering, intelligent automation, and full-stack development.
-
-I am particularly interested in the intersection of software engineering and artificial intelligence — exploring how intelligent systems can reason, adapt, learn, collaborate, and solve increasingly complex problems.
+I design and develop autonomous systems, multi-agent architectures, and modern digital platforms, with an emphasis on reliability, security, scalability, and computational efficiency.
 
 ---
 
@@ -27,13 +24,13 @@ I am particularly interested in the intersection of software engineering and art
 
 | Domain | Focus |
 |:---|:---|
-| **Artificial Intelligence** | Autonomous agents, reasoning architectures, continual learning |
-| **AI Orchestration** | Multi-agent collaboration, task delegation, tool integration |
-| **Software Engineering** | System architecture, modular development, reliability |
-| **Data Engineering** | Data pipelines, transformation, analytics, database systems |
-| **Full-Stack Development** | Modern web applications, APIs, digital platforms |
-| **Intelligent Automation** | Workflow optimization, autonomous execution, process engineering |
-| **AI Research & Experimentation** | Neural architectures, adaptive systems, model engineering |
+| **Artificial Intelligence** | Autonomous agents, reasoning, continual learning |
+| **AI Orchestration** | Multi-agent architectures, collaborative execution |
+| **Software Engineering** | System architecture, security, reliability |
+| **Data Engineering** | Data pipelines, analytics, database systems |
+| **Full-Stack Development** | Web applications, APIs, digital platforms |
+| **Intelligent Automation** | Autonomous execution, workflow optimization |
+| **AI Research** | Neural architectures, adaptive intelligence, open-weight models |
 
 ---
 
@@ -41,13 +38,13 @@ I am particularly interested in the intersection of software engineering and art
 
 | Project | Overview |
 |:---|:---|
-| **[Universal AI Skills](https://github.com/DanielTanasescu9/Universal-AI-Skills)** | A publicly available ecosystem of 64 specialized AI skills covering engineering, research, strategy, design, and quality assurance. |
-| **THE MACHINE** | An experimental intelligence architecture exploring autonomous reasoning, continual learning, adaptation, and discovery. |
-| **[AI-CEO](https://github.com/DanielTanasescu9/AI-CEO)** | A multi-agent orchestration system designed for autonomous software development and coordinated task execution. |
-| **[RAW AI FACTORY](https://github.com/DanielTanasescu9/Raw-AI-Factory)** | An experimental AI engineering and model development infrastructure. |
-| **Data Mastery Academy** | A digital education platform for programming, data analytics, and technology education. |
-| **LEDGER-AI** | An intelligent personal finance application combining deterministic financial processing with AI-assisted analysis. |
-| **VOX-FABLE** | A digital storytelling and audio publishing platform. |
+| **[Universal AI Skills](https://github.com/DanielTanasescu9/Universal-AI-Skills)** | An ecosystem of 64 specialized AI skills for engineering, research, strategy, and quality assurance. |
+| **THE MACHINE** | Experimental autonomous intelligence architecture focused on reasoning, adaptation, and continual learning. |
+| **[AI-CEO](https://github.com/DanielTanasescu9/AI-CEO)** | Multi-agent orchestration for autonomous software development and coordinated execution. |
+| **[RAW AI FACTORY](https://github.com/DanielTanasescu9/Raw-AI-Factory)** | Experimental AI engineering and model development infrastructure. |
+| **Data Mastery Academy** | Digital education platform for programming, data analytics, and technology. |
+| **LEDGER-AI** | Personal finance application combining deterministic processing with AI-assisted analysis. |
+| **VOX-FABLE** | Digital storytelling and audio publishing platform. |
 
 ---
 
@@ -86,31 +83,6 @@ I am particularly interested in the intersection of software engineering and art
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
-
----
-
-<img width="100%" alt="05 / Engineering Principles" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:142D52,100:030712&height=60&text=05%20%2F%20ENGINEERING%20PRINCIPLES&fontSize=23&fontColor=E5E4E2" />
-
-| Principle | Philosophy |
-|:---|:---|
-| **ARCHITECTURE** | Establish clear system foundations before implementation. |
-| **RELIABILITY** | Build maintainable, testable, and dependable software. |
-| **EVIDENCE** | Validate assumptions through testing and measurable results. |
-| **SECURITY** | Treat security and correctness as architectural requirements. |
-| **INNOVATION** | Challenge conventional approaches and explore better solutions. |
-| **SIMPLICITY** | Eliminate unnecessary complexity without sacrificing capability. |
-
----
-
-<img width="100%" alt="06 / Research Interests" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:142D52,100:030712&height=60&text=06%20%2F%20RESEARCH%20INTERESTS&fontSize=23&fontColor=E5E4E2" />
-
-- Autonomous intelligence and adaptive AI architectures
-- Multi-agent reasoning and collaborative execution
-- Continual learning and knowledge consolidation
-- Local and open-weight artificial intelligence
-- AI-assisted software engineering
-- Intelligent automation and decision systems
-- Computational efficiency and resource optimization
 
 ---
 
